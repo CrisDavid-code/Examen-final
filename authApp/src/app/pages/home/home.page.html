@@ -1,0 +1,16 @@
+<ion-content class="home-content">
+  <div class="home-box">
+    <h1>Bienvenido al <span>EXAMEN FINAL</span></h1>
+
+    <ion-button expand="block" color="secondary" shape="round" class="btn" (click)="goToProfile()">
+       Ir al Perfil
+    </ion-button>
+
+    <ion-button expand="block" color="danger" shape="round" class="btn" (click)="logout()">
+       Cerrar sesión
+    </ion-button>
+  </div>
+
+  
+  <router-outlet></router-outlet>
+</ion-content>

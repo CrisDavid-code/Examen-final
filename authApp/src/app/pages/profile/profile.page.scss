@@ -1,0 +1,30 @@
+.profile-content {
+  --background: #0d1117;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+}
+
+.profile-box {
+  width: 90%;
+  max-width: 480px;
+}
+
+h2 {
+  color: #58a6ff;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.input-item {
+  --background: #21262d;
+  margin-bottom: 16px;
+  border-radius: 10px;
+}
+
+.btn-save {
+  margin-top: 12px;
+  height: 46px;
+  font-size: 18px;
+}
